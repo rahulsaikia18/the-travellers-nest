@@ -4,11 +4,10 @@ import { ArrowUpRight, Menu, X } from 'lucide-react';
 import { BrandMark } from './BrandMark';
 import { NAV_LINKS, SITE_INFO, WHATSAPP_URL } from '../data/siteConfig';
 
-export default function Navbar({ activeSection, onNavigate }) {
+export default function Navbar({ currentPath, onNavigate }) {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const menuRef = useRef(null);
-  const navRef = useRef(null);
 
   useEffect(() => {
     const onScroll = () => {
@@ -58,34 +57,27 @@ export default function Navbar({ activeSection, onNavigate }) {
     };
   }, [mobileOpen]);
 
-  const handleLinkClick = (e, href) => {
+  const handleLinkClick = (e, path) => {
     e.preventDefault();
     setMobileOpen(false);
-    if (onNavigate) {
-      onNavigate(href);
-    } else {
-      const target = document.querySelector(href);
-      target?.scrollIntoView({ behavior: 'smooth' });
-    }
+    onNavigate(path);
   };
 
   return (
     <>
       <header
-        ref={navRef}
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
           isScrolled
             ? 'bg-ivory/92 backdrop-blur-md text-forest border-b border-forest/10 py-3.5 shadow-[0_8px_30px_rgba(22,38,30,0.06)]'
-            : 'bg-gradient-to-b from-forest/65 via-forest/25 to-transparent text-ivory py-5 md:py-6'
+            : 'bg-gradient-to-b from-forest/70 via-forest/30 to-transparent text-ivory py-5 md:py-6'
         }`}
       >
         <div className="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12 flex items-center justify-between gap-4">
-          {/* Brand Wordmark */}
           <a
-            href="#hero"
-            onClick={(e) => handleLinkClick(e, '#hero')}
+            href="/"
+            onClick={(e) => handleLinkClick(e, '/')}
             className="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-terracotta rounded-sm"
-            aria-label="The Traveller's Nest — Back to top"
+            aria-label="The Traveller's Nest — Home"
           >
             <BrandMark
               className="w-8 h-8 transition-transform duration-500 group-hover:scale-105"
@@ -106,24 +98,25 @@ export default function Navbar({ activeSection, onNavigate }) {
             </div>
           </a>
 
-          {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center gap-8" aria-label="Primary navigation">
-            {NAV_LINKS.map((link) => (
-              <a
-                key={link.id}
-                href={link.href}
-                onClick={(e) => handleLinkClick(e, link.href)}
-                data-active={activeSection === link.id}
-                className={`editorial-link text-xs uppercase tracking-[0.18em] font-medium transition-opacity duration-300 ${
-                  activeSection === link.id ? 'opacity-100' : 'opacity-80 hover:opacity-100'
-                }`}
-              >
-                {link.label}
-              </a>
-            ))}
+          <nav className="hidden lg:flex items-center gap-7" aria-label="Primary navigation">
+            {NAV_LINKS.map((link) => {
+              const isActive = currentPath === link.path;
+              return (
+                <a
+                  key={link.id}
+                  href={link.path}
+                  onClick={(e) => handleLinkClick(e, link.path)}
+                  data-active={isActive}
+                  className={`editorial-link text-xs uppercase tracking-[0.18em] font-medium transition-opacity duration-300 ${
+                    isActive ? 'opacity-100' : 'opacity-80 hover:opacity-100'
+                  }`}
+                >
+                  {link.label}
+                </a>
+              );
+            })}
           </nav>
 
-          {/* Desktop Reserve CTA + Mobile Menu Trigger */}
           <div className="flex items-center gap-3">
             <a
               href={WHATSAPP_URL}
@@ -156,19 +149,18 @@ export default function Navbar({ activeSection, onNavigate }) {
         </div>
       </header>
 
-      {/* Full-Screen Editorial Mobile Menu */}
       <div
         ref={menuRef}
         className="fixed inset-0 z-40 bg-forest text-ivory flex flex-col justify-between px-6 pt-28 pb-10 lg:hidden invisible opacity-0"
         aria-hidden={!mobileOpen}
       >
-        <nav className="flex flex-col gap-5" aria-label="Mobile navigation">
+        <nav className="flex flex-col gap-4" aria-label="Mobile navigation">
           {NAV_LINKS.map((link, idx) => (
             <a
               key={link.id}
-              href={link.href}
-              onClick={(e) => handleLinkClick(e, link.href)}
-              className="mobile-nav-item group flex items-baseline gap-4 border-b border-ivory/10 pb-4"
+              href={link.path}
+              onClick={(e) => handleLinkClick(e, link.path)}
+              className="mobile-nav-item group flex items-baseline gap-4 border-b border-ivory/10 pb-3.5"
             >
               <span className="font-serif italic text-sm text-terracotta-light">
                 0{idx + 1}

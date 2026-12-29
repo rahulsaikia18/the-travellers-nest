@@ -15,7 +15,7 @@ export const SITE_INFO = {
   category: 'Luxury Homestay & Nature Retreat',
   addressLine1: 'Dhakuakhana, Gandhi Gaon',
   addressLine2: 'Lakhimpur, Assam – 787055, India',
-  fullAddress: 'The Traveller\'s Nest, Dhakuakhana, Gandhi Gaon, Lakhimpur, Assam – 787055, India',
+  fullAddress: "The Traveller's Nest, Dhakuakhana, Gandhi Gaon, Lakhimpur, Assam – 787055, India",
   email: 'thetravellersnesthelpdesk@gmail.com',
   phoneDisplay: '+91 6003568182',
   phoneHref: 'tel:+916003568182',
@@ -24,11 +24,12 @@ export const SITE_INFO = {
 };
 
 export const NAV_LINKS = [
-  { id: 'about', label: 'The Sanctuary', href: '#about' },
-  { id: 'experience', label: 'Experience', href: '#experience' },
-  { id: 'gallery', label: 'Gallery', href: '#gallery' },
-  { id: 'location', label: 'Location', href: '#location' },
-  { id: 'faq', label: 'FAQ', href: '#faq' },
+  { id: 'home', label: 'Home', path: '/' },
+  { id: 'about', label: 'About', path: '/about' },
+  { id: 'experience', label: 'Rooms & Stay', path: '/experience' },
+  { id: 'gallery', label: 'Gallery', path: '/gallery' },
+  { id: 'location', label: 'Location', path: '/location' },
+  { id: 'contact', label: 'Enquire', path: '/contact' },
 ];
 
 export const FAQ_ITEMS = [
@@ -50,7 +51,7 @@ export const FAQ_ITEMS = [
   {
     question: 'How can I get directions to the homestay?',
     answer:
-      'You can use the "Get Directions" button in our Location section to open Google Maps for Dhakuakhana, Gandhi Gaon, Lakhimpur, Assam – 787055. You may also message us on WhatsApp for local route guidance.',
+      'You can use the "Get Directions" button in our Location page or section to open Google Maps for Dhakuakhana, Gandhi Gaon, Lakhimpur, Assam – 787055. You may also message us on WhatsApp for local route guidance.',
   },
   {
     question: 'How can I check room availability and pricing?',

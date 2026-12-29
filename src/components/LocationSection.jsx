@@ -1,10 +1,10 @@
 import { ArrowUpRight, MapPin } from 'lucide-react';
 import EditorialImage from './EditorialImage';
-import { HOMESTAY_PHOTOS } from '../data/photos';
+import { getPhotoById } from '../data/photos';
 import { GOOGLE_MAPS_URL, SITE_INFO, WHATSAPP_URL } from '../data/siteConfig';
 
 export default function LocationSection() {
-  const locationPhoto = HOMESTAY_PHOTOS[7];
+  const locationPhoto = getPhotoById('gate'); // homestay gate.jpg (4:3 landscape)
 
   return (
     <section
@@ -19,8 +19,8 @@ export default function LocationSection() {
               <EditorialImage
                 src={locationPhoto.src}
                 alt={locationPhoto.alt}
-                label="08 · Dhakuakhana Landscape"
-                className="aspect-[16/11] w-full"
+                label="06 · Arrival Gate"
+                className="aspect-[4/3] w-full"
               />
               {/* Editorial Location Stamp */}
               <div className="mt-4 flex flex-wrap items-center justify-between gap-2 text-xs uppercase tracking-[0.2em] text-forest">

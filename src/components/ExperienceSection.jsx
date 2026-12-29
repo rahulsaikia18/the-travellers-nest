@@ -3,7 +3,7 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import EditorialImage from './EditorialImage';
 import { TopographicContours } from './BrandMark';
-import { HOMESTAY_PHOTOS } from '../data/photos';
+import { getPhotoById } from '../data/photos';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -36,8 +36,8 @@ const EXPERIENCE_PILLARS = [
 
 export default function ExperienceSection() {
   const sectionRef = useRef(null);
-  const featurePhoto = HOMESTAY_PHOTOS[5];
-  const secondaryPhoto = HOMESTAY_PHOTOS[6];
+  const featurePhoto = getPhotoById('room-bed-1');
+  const secondaryPhoto = getPhotoById('room-table');
 
   useEffect(() => {
     const ctx = gsap.context(() => {

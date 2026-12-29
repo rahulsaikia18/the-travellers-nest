@@ -4,7 +4,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import EditorialImage from './EditorialImage';
 import { TopographicContours } from './BrandMark';
-import { HOMESTAY_PHOTOS } from '../data/photos';
+import { getPhotoById } from '../data/photos';
 import { WHATSAPP_URL } from '../data/siteConfig';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -14,8 +14,8 @@ export default function Hero({ onExplore }) {
   const bgRef = useRef(null);
   const insetRef = useRef(null);
 
-  const heroPhoto = HOMESTAY_PHOTOS[0];
-  const insetPhoto = HOMESTAY_PHOTOS[1];
+  const heroPhoto = getPhotoById('building-long-range');
+  const insetPhoto = getPhotoById('entry');
 
   useEffect(() => {
     const ctx = gsap.context(() => {

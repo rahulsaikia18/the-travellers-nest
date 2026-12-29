@@ -8,29 +8,21 @@ import { HOMESTAY_PHOTOS } from '../data/photos';
 
 gsap.registerPlugin(ScrollTrigger);
 
-/**
- * Editorial grid placement for all 13 photographs so each frame has
- * an intentional scale and aspect ratio rather than 13 identical cards.
- */
-const GALLERY_SPANS = [
-  'md:col-span-7 aspect-[16/10]', // 01
-  'md:col-span-5 aspect-[4/5]',   // 02
-  'md:col-span-4 aspect-[3/4]',   // 03
-  'md:col-span-4 aspect-square',  // 04
-  'md:col-span-4 aspect-[4/3]',   // 05
-  'md:col-span-6 aspect-[16/11]', // 06
-  'md:col-span-6 aspect-[16/11]', // 07
-  'md:col-span-8 aspect-[16/9]',  // 08
-  'md:col-span-4 aspect-[3/4]',   // 09
-  'md:col-span-5 aspect-[4/5]',   // 10
-  'md:col-span-7 aspect-[16/10]', // 11
-  'md:col-span-5 aspect-square',  // 12
-  'md:col-span-7 aspect-[16/10]', // 13
+const FILTERS = [
+  { id: 'all', label: 'All Photographs (15)' },
+  { id: 'exterior', label: 'Exterior & Grounds (7)' },
+  { id: 'rooms', label: 'Rooms & Interiors (8)' },
 ];
 
 export default function GallerySection() {
   const sectionRef = useRef(null);
+  const [filter, setFilter] = useState('all');
   const [activeIndex, setActiveIndex] = useState(null);
+
+  const visiblePhotos =
+    filter === 'all'
+      ? HOMESTAY_PHOTOS
+      : HOMESTAY_PHOTOS.filter((p) => p.category === filter);
 
   useEffect(() => {
     const ctx = gsap.context(() => {
@@ -38,62 +30,76 @@ export default function GallerySection() {
       if (prefersReduced) return;
 
       gsap.from('.gallery-card', {
-        y: 36,
+        y: 30,
         opacity: 0,
-        duration: 0.85,
-        stagger: { amount: 0.6, from: 'start' },
+        duration: 0.75,
+        stagger: { amount: 0.45, from: 'start' },
         ease: 'power3.out',
         scrollTrigger: {
           trigger: '.gallery-grid',
-          start: 'top 82%',
+          start: 'top 85%',
           once: true,
         },
       });
     }, sectionRef);
 
     return () => ctx.revert();
-  }, []);
+  }, [filter]);
 
   return (
     <section
       id="gallery"
       ref={sectionRef}
-      className="py-24 sm:py-32 lg:py-40 bg-ivory-soft text-charcoal"
+      className="py-20 sm:py-28 lg:py-36 bg-ivory-soft text-charcoal"
     >
       <div className="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12">
-        {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 lg:mb-20">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12 lg:mb-16">
           <div>
             <p className="text-xs uppercase tracking-[0.26em] text-terracotta font-medium mb-4">
-              03 · Visual Journal
+              Visual Journal · 15 Original Frames
             </p>
             <h2 className="font-serif font-light text-4xl sm:text-5xl lg:text-6xl leading-[1.08] text-forest">
               Inside <span className="italic">The Traveller’s Nest</span>
             </h2>
           </div>
 
-          <p className="text-sm sm:text-base text-charcoal-muted max-w-md leading-relaxed">
-            Thirteen glimpses of our homestay in Dhakuakhana — quiet interiors, natural light, and
-            the serene atmosphere of Gandhi Gaon, Lakhimpur. Click any frame to view full-screen.
-          </p>
+          {/* Filter Tabs */}
+          <div className="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filter gallery photographs">
+            {FILTERS.map((f) => {
+              const active = filter === f.id;
+              return (
+                <button
+                  key={f.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={active}
+                  onClick={() => setFilter(f.id)}
+                  className={`px-4 py-2.5 text-xs uppercase tracking-[0.16em] font-medium border transition-colors duration-300 cursor-pointer ${
+                    active
+                      ? 'bg-forest text-ivory border-forest'
+                      : 'bg-transparent text-forest border-forest/20 hover:border-forest'
+                  }`}
+                >
+                  {f.label}
+                </button>
+              );
+            })}
+          </div>
         </div>
 
-        {/* 13-Photo Editorial Masonry Grid */}
-        <div className="gallery-grid grid grid-cols-1 md:grid-cols-12 gap-5 sm:gap-6 lg:gap-8 items-stretch">
-          {HOMESTAY_PHOTOS.map((photo, index) => {
-            const spanClass = GALLERY_SPANS[index] || 'md:col-span-6 aspect-[4/3]';
+        {/* 15-Photo Editorial Grid respecting natural 3:4 portrait and 4:3 landscape ratios */}
+        <div className="gallery-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+          {visiblePhotos.map((photo, index) => {
+            const isLandscape = photo.orientation === 'landscape';
+            const colClass = isLandscape ? 'lg:col-span-8' : 'lg:col-span-4';
+            const aspectClass = isLandscape ? 'aspect-[4/3]' : 'aspect-[3/4]';
+
             return (
-              <figure
-                key={photo.id}
-                className={`gallery-card group relative flex flex-col ${spanClass.split(' ')[0]}`}
-              >
+              <figure key={photo.id} className={`gallery-card group flex flex-col ${colClass}`}>
                 <button
                   type="button"
                   onClick={() => setActiveIndex(index)}
-                  className={`relative w-full overflow-hidden text-left cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-terracotta ${spanClass
-                    .split(' ')
-                    .slice(1)
-                    .join(' ')}`}
+                  className={`relative w-full overflow-hidden text-left cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-terracotta ${aspectClass}`}
                   aria-label={`Open photograph ${photo.number}: ${photo.caption}`}
                 >
                   <EditorialImage
@@ -104,7 +110,6 @@ export default function GallerySection() {
                     className="w-full h-full"
                   />
 
-                  {/* Subtle hover overlay */}
                   <div className="absolute inset-0 bg-forest/0 group-hover:bg-forest/25 transition-colors duration-500 flex items-end justify-between p-4 sm:p-5 opacity-0 group-hover:opacity-100">
                     <span className="text-xs uppercase tracking-[0.2em] text-ivory bg-forest/80 px-3 py-1.5 backdrop-blur-xs">
                       View {photo.number}
@@ -120,7 +125,7 @@ export default function GallerySection() {
                     {photo.caption}
                   </span>
                   <span className="tracking-[0.2em] uppercase text-[10px]">
-                    {photo.number} / 13
+                    {photo.number} / 15
                   </span>
                 </figcaption>
               </figure>
@@ -129,10 +134,9 @@ export default function GallerySection() {
         </div>
       </div>
 
-      {/* Full-Screen Lightbox */}
       {activeIndex !== null && (
         <Lightbox
-          photos={HOMESTAY_PHOTOS}
+          photos={visiblePhotos}
           currentIndex={activeIndex}
           onClose={() => setActiveIndex(null)}
           onChange={setActiveIndex}

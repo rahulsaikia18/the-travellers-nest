@@ -3,16 +3,16 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import EditorialImage from './EditorialImage';
 import { RiverDivider } from './BrandMark';
-import { HOMESTAY_PHOTOS } from '../data/photos';
+import { getPhotoById } from '../data/photos';
 
 gsap.registerPlugin(ScrollTrigger);
 
 export default function AboutSection() {
   const sectionRef = useRef(null);
 
-  const photoPrimary = HOMESTAY_PHOTOS[2];
-  const photoSecondary = HOMESTAY_PHOTOS[3];
-  const photoWide = HOMESTAY_PHOTOS[4];
+  const photoPrimary = getPhotoById('building-1');
+  const photoSecondary = getPhotoById('room-mirror');
+  const photoWide = getPhotoById('gate');
 
   useEffect(() => {
     const ctx = gsap.context(() => {
@@ -117,7 +117,7 @@ export default function AboutSection() {
                     src={photoSecondary.src}
                     alt={photoSecondary.alt}
                     label="04 · Natural Light"
-                    className="aspect-square w-full"
+                    className="aspect-[3/4] w-full"
                   />
                 </div>
                 <p className="mt-3 text-xs uppercase tracking-[0.18em] text-charcoal-muted">

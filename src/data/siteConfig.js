@@ -39,6 +39,11 @@ export const FAQ_ITEMS = [
       "The Traveller's Nest is located in Dhakuakhana, Gandhi Gaon, Lakhimpur, Assam – 787055, India, offering a peaceful private stay surrounded by the natural calm of Upper Assam.",
   },
   {
+    question: "What kind of stay is The Traveller's Nest in Dhakuakhana?",
+    answer:
+      "The Traveller's Nest is a luxury boutique homestay and nature retreat in Dhakuakhana, Lakhimpur, Assam, offering private accommodation, calm surroundings, and personal Assamese hospitality.",
+  },
+  {
     question: "How can I enquire about staying at The Traveller's Nest?",
     answer:
       'All stay enquiries are handled personally via WhatsApp. Click any "Reserve Your Stay" or "Enquire on WhatsApp" button on this website to send us a direct message at +91 6003568182.',

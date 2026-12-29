@@ -14,19 +14,43 @@ import ContactPage from './pages/ContactPage';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const PAGE_TITLES = {
-  '/': "The Traveller's Nest | Luxury Homestay in Dhakuakhana, Lakhimpur, Assam",
-  '/about': "About | The Traveller's Nest — Dhakuakhana, Assam",
-  '/experience': "Rooms & Experience | The Traveller's Nest — Dhakuakhana, Assam",
-  '/gallery': "Gallery (15 Photos) | The Traveller's Nest — Dhakuakhana, Assam",
-  '/location': "Location & Directions | The Traveller's Nest — Dhakuakhana, Assam",
-  '/contact': "Enquire & Contact | The Traveller's Nest — Dhakuakhana, Assam",
+const PAGE_META = {
+  '/': {
+    title: "The Traveller's Nest | Luxury Homestay in Dhakuakhana, Lakhimpur, Assam",
+    description:
+      "The Traveller's Nest is a luxury boutique homestay in Dhakuakhana, Gandhi Gaon, Lakhimpur, Assam 787055. Private accommodation surrounded by nature and warm Assamese hospitality.",
+  },
+  '/about': {
+    title: "About | The Traveller's Nest — Boutique Homestay in Dhakuakhana, Assam",
+    description:
+      "Discover the story and serene setting of The Traveller's Nest, a peaceful private homestay in Gandhi Gaon, Dhakuakhana, Lakhimpur, Assam.",
+  },
+  '/experience': {
+    title: "Rooms & Experience | The Traveller's Nest — Dhakuakhana, Lakhimpur, Assam",
+    description:
+      "Explore private rooms, calm interiors, and the peaceful hospitality experience at The Traveller's Nest homestay in Dhakuakhana, Assam.",
+  },
+  '/gallery': {
+    title: "Gallery (15 Photos) | The Traveller's Nest — Dhakuakhana, Assam",
+    description:
+      "Browse 15 original photographs of The Traveller's Nest homestay in Dhakuakhana, Lakhimpur, Assam — exterior grounds, entrance, bedrooms, and interiors.",
+  },
+  '/location': {
+    title: "Location & Directions | The Traveller's Nest — Dhakuakhana, Assam 787055",
+    description:
+      "Find directions to The Traveller's Nest at Dhakuakhana, Gandhi Gaon, Lakhimpur, Assam – 787055, India.",
+  },
+  '/contact': {
+    title: "Enquire & Contact | The Traveller's Nest — Dhakuakhana, Assam",
+    description:
+      "Enquire about room availability, options, and pricing at The Traveller's Nest in Dhakuakhana, Lakhimpur, Assam via WhatsApp (+91 6003568182).",
+  },
 };
 
 function normalizePath(pathname) {
   if (!pathname || pathname === '/') return '/';
   const cleaned = pathname.replace(/\/+$/, '');
-  return PAGE_TITLES[cleaned] ? cleaned : '/';
+  return PAGE_META[cleaned] ? cleaned : '/';
 }
 
 export default function App() {
@@ -68,7 +92,20 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    document.title = PAGE_TITLES[currentPath] || PAGE_TITLES['/'];
+    const meta = PAGE_META[currentPath] || PAGE_META['/'];
+    document.title = meta.title;
+
+    const descEl = document.querySelector('meta[name="description"]');
+    if (descEl) descEl.setAttribute('content', meta.description);
+
+    const canonicalEl = document.querySelector('link[rel="canonical"]');
+    if (canonicalEl) {
+      canonicalEl.setAttribute(
+        'href',
+        currentPath === '/' ? 'https://thetravellersnest.in/' : `https://thetravellersnest.in${currentPath}`
+      );
+    }
+
     if (lenisRef.current) {
       lenisRef.current.scrollTo(0, { immediate: true });
     } else {

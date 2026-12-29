@@ -46,9 +46,8 @@ export default function EditorialImage({
             />
           </svg>
           <BrandMark
-            className="w-8 h-8 mb-3 opacity-60"
-            strokeColor="currentColor"
-            accentColor="#A85C42"
+            className="w-11 h-7 mb-3 opacity-60"
+            variant={darkFallback ? 'light' : 'dark'}
           />
           {label && (
             <span className="font-serif italic text-sm tracking-wide opacity-75">

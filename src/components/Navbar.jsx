@@ -80,9 +80,8 @@ export default function Navbar({ currentPath, onNavigate }) {
             aria-label="The Traveller's Nest — Home"
           >
             <BrandMark
-              className="w-8 h-8 transition-transform duration-500 group-hover:scale-105"
-              strokeColor="currentColor"
-              accentColor={isScrolled ? '#A85C42' : '#E4DDD0'}
+              className="w-11 h-7 sm:w-12 sm:h-8 transition-transform duration-500 group-hover:scale-105"
+              variant={isScrolled ? 'brand' : 'light'}
             />
             <div className="flex flex-col leading-none">
               <span className="font-serif text-lg sm:text-xl tracking-wide font-medium">

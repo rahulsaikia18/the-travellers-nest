@@ -144,7 +144,7 @@ export default function Hero({ onExplore }) {
               <button
                 type="button"
                 onClick={onExplore}
-                className="inline-flex items-center gap-2.5 border border-ivory/35 text-ivory px-7 py-4 text-xs uppercase tracking-[0.2em] font-medium hover:bg-ivory hover:text-forest transition-colors duration-300 cursor-pointer"
+                className="inline-flex items-center gap-2.5 border border-ivory/35  px-7 py-4 text-xs uppercase tracking-[0.2em] font-medium bg-ivory text-forest transition-colors duration-300 cursor-pointer"
               >
                 <span>Explore the Stay</span>
                 <ArrowDown className="w-3.5 h-3.5" aria-hidden="true" />

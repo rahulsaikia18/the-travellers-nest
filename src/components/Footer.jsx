@@ -20,7 +20,7 @@ export default function Footer({ onNavigate }) {
               onClick={(e) => handleNav(e, '/')}
               className="flex items-center gap-3 w-fit"
             >
-              <BrandMark className="w-9 h-9" strokeColor="#F5F1E8" accentColor="#C07358" />
+              <BrandMark className="w-12 h-8" variant="light" />
               <div>
                 <p className="font-serif text-2xl tracking-wide">{SITE_INFO.name}</p>
                 <p className="text-[10px] uppercase tracking-[0.24em] text-ivory/65">

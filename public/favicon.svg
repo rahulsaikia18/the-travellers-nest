@@ -1,7 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="14" fill="#16261E"/>
-  <path d="M16 40C22 33 28 31 32 31C36 31 42 33 48 40" stroke="#F5F1E8" stroke-width="1.75" stroke-linecap="round"/>
-  <path d="M20 45C25 40 29 38.5 32 38.5C35 38.5 39 40 44 45" stroke="#A85C42" stroke-width="1.5" stroke-linecap="round"/>
-  <path d="M32 16C26 22 25 28 28 32C30.5 29 32 25 32 16Z" stroke="#F5F1E8" stroke-width="1.5" stroke-linejoin="round"/>
-  <path d="M32 16C38 22 39 28 36 32C33.5 29 32 25 32 16Z" stroke="#F5F1E8" stroke-width="1.5" stroke-linejoin="round"/>
+  <rect width="64" height="64" rx="14" fill="#FAF7F0"/>
+  <path d="M19 25C14 25.5 9.5 22.5 8 17.5C13 17 17.5 19.5 19 25Z" fill="#6FB55A"/>
+  <path d="M21 23.5C19.5 19.5 20.5 15.5 24 13.5C25.5 17 24.5 21 21 23.5Z" fill="#6FB55A"/>
+  <path d="M49 38C47.5 34.5 48 31 50.5 28.5C52 31.5 51.5 35.5 49 38Z" fill="#6FB55A"/>
+  <path d="M51 39C52 35.5 54.5 33 58 32.5C57.5 36 54.5 38.5 51 39Z" fill="#6FB55A"/>
+  <path d="M8 45L23 26L36 42.5" stroke="#18864B" stroke-width="4.2" stroke-linejoin="miter"/>
+  <path d="M26 45L39.5 28L54 45" stroke="#18864B" stroke-width="4.2" stroke-linejoin="miter"/>
+  <g fill="#18864B">
+    <rect x="20" y="35.5" width="2.3" height="2.3"/>
+    <rect x="23.5" y="35.5" width="2.3" height="2.3"/>
+    <rect x="20" y="39" width="2.3" height="2.3"/>
+    <rect x="23.5" y="39" width="2.3" height="2.3"/>
+    <rect x="37" y="36.5" width="2.3" height="2.3"/>
+    <rect x="40.5" y="36.5" width="2.3" height="2.3"/>
+    <rect x="37" y="40" width="2.3" height="2.3"/>
+    <rect x="40.5" y="40" width="2.3" height="2.3"/>
+  </g>
 </svg>

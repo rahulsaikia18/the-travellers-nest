@@ -1,38 +1,89 @@
-export function BrandMark({ className = 'w-8 h-8', strokeColor = 'currentColor', accentColor = '#A85C42' }) {
+export function BrandMark({
+  className = 'w-12 h-8',
+  variant = 'auto', // 'brand' | 'light' | 'dark' | 'auto'
+}) {
+  const roofColor =
+    variant === 'light'
+      ? '#F5F1E8'
+      : variant === 'dark'
+        ? '#16261E'
+        : '#18864B';
+
+  const leafColor =
+    variant === 'light'
+      ? '#C07358'
+      : variant === 'dark'
+        ? '#2E6F49'
+        : '#6FB55A';
+
   return (
     <svg
-      viewBox="0 0 48 48"
+      viewBox="0 0 120 72"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={className}
       aria-hidden="true"
     >
-      {/* Woven nest arc */}
+      {/* Top-left leaves */}
       <path
-        d="M8 31C14 23 20 20.5 24 20.5C28 20.5 34 23 40 31"
-        stroke={strokeColor}
-        strokeWidth="1.4"
+        d="M34 25C25 26 16 20 13 11C22 10 31 15 34 25Z"
+        fill={leafColor}
+      />
+      <path
+        d="M17 15C22 18 27 21 31 24"
+        stroke={variant === 'light' ? '#16261E' : '#FAF7F0'}
+        strokeWidth="1.2"
         strokeLinecap="round"
+        opacity="0.7"
       />
       <path
-        d="M12.5 36C17.5 30 21 28.5 24 28.5C27 28.5 30.5 30 35.5 36"
-        stroke={accentColor}
-        strokeWidth="1.3"
-        strokeLinecap="round"
+        d="M37 22C34 15 36 8 42 4C45 10 43 18 37 22Z"
+        fill={leafColor}
       />
-      {/* Botanical twin leaves rising from the nest */}
+
+      {/* Right-side leaves */}
       <path
-        d="M24 8C19 13.5 18 18.5 21 22C23 19.5 24 15.5 24 8Z"
-        stroke={strokeColor}
-        strokeWidth="1.3"
-        strokeLinejoin="round"
+        d="M93 48C90 41 91 34 96 29C99 35 98 43 93 48Z"
+        fill={leafColor}
       />
       <path
-        d="M24 8C29 13.5 30 18.5 27 22C25 19.5 24 15.5 24 8Z"
-        stroke={strokeColor}
-        strokeWidth="1.3"
-        strokeLinejoin="round"
+        d="M96 50C98 43 103 38 110 37C109 44 103 49 96 50Z"
+        fill={leafColor}
       />
+
+      {/* Left peaked roofline */}
+      <path
+        d="M14 59L41 25L65 55"
+        stroke={roofColor}
+        strokeWidth="7.5"
+        strokeLinecap="butt"
+        strokeLinejoin="miter"
+      />
+
+      {/* Right peaked roofline */}
+      <path
+        d="M47 59L72 28L99 59"
+        stroke={roofColor}
+        strokeWidth="7.5"
+        strokeLinecap="butt"
+        strokeLinejoin="miter"
+      />
+
+      {/* Left 4-pane window */}
+      <g fill={roofColor}>
+        <rect x="36" y="42" width="4" height="4" />
+        <rect x="42" y="42" width="4" height="4" />
+        <rect x="36" y="48" width="4" height="4" />
+        <rect x="42" y="48" width="4" height="4" />
+      </g>
+
+      {/* Right 4-pane window */}
+      <g fill={roofColor}>
+        <rect x="67" y="44" width="4" height="4" />
+        <rect x="73" y="44" width="4" height="4" />
+        <rect x="67" y="50" width="4" height="4" />
+        <rect x="73" y="50" width="4" height="4" />
+      </g>
     </svg>
   );
 }

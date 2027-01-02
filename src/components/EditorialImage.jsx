@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { BrandMark } from './BrandMark';
 
 /**
- * Renders a homestay photograph with smooth load transition and a refined
+ * Renders a Hotel photograph with smooth load transition and a refined
  * editorial architectural frame if the photo file has not yet been placed in public/assets/.
  */
 export default function EditorialImage({

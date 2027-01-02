@@ -115,7 +115,7 @@ export default function Hero({ onExplore }) {
             <div className="hero-stagger inline-flex items-center gap-3">
               <span className="w-8 h-px bg-terracotta-light" aria-hidden="true" />
               <p className="text-[11px] sm:text-xs uppercase tracking-[0.26em] text-ivory/85 font-medium">
-                Dhakuakhana · Gandhi Gaon · Lakhimpur, Assam
+                Dhakuakhana · Ghahi Gaon · Lakhimpur, Assam
               </p>
             </div>
 
@@ -126,7 +126,7 @@ export default function Hero({ onExplore }) {
             </h1>
 
             <p className="hero-stagger text-sm sm:text-base md:text-lg text-ivory/80 max-w-xl leading-relaxed font-light">
-              A quiet luxury homestay and private nature retreat in Dhakuakhana.
+              A quiet luxury Hotel and private nature retreat in Dhakuakhana.
               Thoughtful comfort, unhurried mornings, and the timeless warmth of Assamese hospitality.
             </p>
 
@@ -175,7 +175,7 @@ export default function Hero({ onExplore }) {
 
         {/* Bottom Editorial Scroll Indicator */}
         <div className="hero-stagger mt-12 sm:mt-16 pt-6 border-t border-ivory/15 flex items-center justify-between text-[11px] uppercase tracking-[0.22em] text-ivory/65">
-          <span>Boutique Homestay · Private Accommodation</span>
+          <span>Boutique Hotel · Private Accommodation</span>
           <button
             type="button"
             onClick={onExplore}

@@ -24,12 +24,12 @@ export default function Footer({ onNavigate }) {
               <div>
                 <p className="font-serif text-2xl tracking-wide">{SITE_INFO.name}</p>
                 <p className="text-[10px] uppercase tracking-[0.24em] text-ivory/65">
-                  Luxury Homestay · Assam
+                  Luxury Hotel · Assam
                 </p>
               </div>
             </a>
             <p className="text-sm text-ivory/75 max-w-sm leading-relaxed font-light">
-              A quiet boutique homestay and nature retreat in Dhakuakhana, Gandhi Gaon, Lakhimpur,
+              A quiet boutique Hotel and nature retreat in Dhakuakhana, Ghahi Gaon, Lakhimpur,
               Assam — crafted for peaceful stays and warm hospitality.
             </p>
           </div>
@@ -104,7 +104,7 @@ export default function Footer({ onNavigate }) {
 
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ivory/55">
           <p>© {year} {SITE_INFO.name}. All rights reserved.</p>
-          <p>Dhakuakhana, Gandhi Gaon, Lakhimpur, Assam – 787055</p>
+          <p>Dhakuakhana, Ghahi Gaon, Lakhimpur, Assam – 787055</p>
         </div>
       </div>
     </footer>

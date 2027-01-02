@@ -1,4 +1,4 @@
-Place your 13 original homestay photographs here as:
+Place your 13 original Hotel photographs here as:
 photo-01.jpg through photo-13.jpg
 
 Recommended assignments (or update src/data/photos.js to match your filenames):

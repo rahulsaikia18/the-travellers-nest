@@ -66,7 +66,7 @@ export default function PhotoSlider({ onNavigate }) {
 
   return (
     <section
-      aria-label="Homestay photograph slider"
+      aria-label="Hotel photograph slider"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
       className="py-20 sm:py-28 lg:py-36 bg-ivory-soft text-charcoal border-b border-charcoal/10 overflow-hidden"

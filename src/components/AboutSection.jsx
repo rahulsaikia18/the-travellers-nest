@@ -78,14 +78,14 @@ export default function AboutSection() {
               01 · The Sanctuary
             </p>
             <h2 className="about-reveal font-serif font-light text-4xl sm:text-5xl lg:text-6xl leading-[1.08] text-forest">
-              A Peaceful Homestay Rooted in{' '}
+              A Peaceful Hotel Rooted in{' '}
               <span className="italic">Dhakuakhana’s</span> Quiet Rhythm.
             </h2>
           </div>
 
           <div className="lg:col-span-4 lg:pb-2">
             <p className="about-reveal text-sm sm:text-base text-charcoal-muted leading-relaxed">
-              Tucked away in Gandhi Gaon, Lakhimpur, The Traveller’s Nest is a boutique homestay
+              Tucked away in Ghahi Gaon, Lakhimpur, The Traveller’s Nest is a boutique Hotel
               for travellers seeking stillness, privacy, and an authentic connection to Assam.
             </p>
           </div>
@@ -137,7 +137,7 @@ export default function AboutSection() {
                 </p>
                 <div className="pt-2">
                   <span className="inline-block text-xs uppercase tracking-[0.2em] text-forest border-b border-forest/30 pb-1">
-                    Gandhi Gaon · Lakhimpur · Assam 787055
+                    Ghahi Gaon · Lakhimpur · Assam 787055
                   </span>
                 </div>
               </div>

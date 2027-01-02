@@ -16,29 +16,29 @@ gsap.registerPlugin(ScrollTrigger);
 
 const PAGE_META = {
   '/': {
-    title: "The Traveller's Nest | Luxury Homestay in Dhakuakhana, Lakhimpur, Assam",
+    title: "The Traveller's Nest | Luxury Hotel in Dhakuakhana, Lakhimpur, Assam",
     description:
-      "The Traveller's Nest is a luxury boutique homestay in Dhakuakhana, Gandhi Gaon, Lakhimpur, Assam 787055. Private accommodation surrounded by nature and warm Assamese hospitality.",
+      "The Traveller's Nest is a luxury boutique Hotel in Dhakuakhana, Ghahi Gaon, Lakhimpur, Assam 787055. Private accommodation surrounded by nature and warm Assamese hospitality.",
   },
   '/about': {
-    title: "About | The Traveller's Nest — Boutique Homestay in Dhakuakhana, Assam",
+    title: "About | The Traveller's Nest — Boutique Hotel in Dhakuakhana, Assam",
     description:
-      "Discover the story and serene setting of The Traveller's Nest, a peaceful private homestay in Gandhi Gaon, Dhakuakhana, Lakhimpur, Assam.",
+      "Discover the story and serene setting of The Traveller's Nest, a peaceful private Hotel in Ghahi Gaon, Dhakuakhana, Lakhimpur, Assam.",
   },
   '/experience': {
     title: "Rooms & Experience | The Traveller's Nest — Dhakuakhana, Lakhimpur, Assam",
     description:
-      "Explore private rooms, calm interiors, and the peaceful hospitality experience at The Traveller's Nest homestay in Dhakuakhana, Assam.",
+      "Explore private rooms, calm interiors, and the peaceful hospitality experience at The Traveller's Nest Hotel in Dhakuakhana, Assam.",
   },
   '/gallery': {
     title: "Gallery (15 Photos) | The Traveller's Nest — Dhakuakhana, Assam",
     description:
-      "Browse 15 original photographs of The Traveller's Nest homestay in Dhakuakhana, Lakhimpur, Assam — exterior grounds, entrance, bedrooms, and interiors.",
+      "Browse 15 original photographs of The Traveller's Nest Hotel in Dhakuakhana, Lakhimpur, Assam — exterior grounds, entrance, bedrooms, and interiors.",
   },
   '/location': {
     title: "Location & Directions | The Traveller's Nest — Dhakuakhana, Assam 787055",
     description:
-      "Find directions to The Traveller's Nest at Dhakuakhana, Gandhi Gaon, Lakhimpur, Assam – 787055, India.",
+      "Find directions to The Traveller's Nest at Dhakuakhana, Ghahi Gaon, Lakhimpur, Assam – 787055, India.",
   },
   '/contact': {
     title: "Enquire & Contact | The Traveller's Nest — Dhakuakhana, Assam",

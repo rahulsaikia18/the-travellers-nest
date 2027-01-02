@@ -14,7 +14,7 @@ export default function AboutPage({ onNavigate }) {
         eyebrow="About"
         title="A Quiet Sanctuary in"
         italicWord="Dhakuakhana"
-        subtitle="The Traveller's Nest is a luxury boutique homestay in Gandhi Gaon, Lakhimpur, Assam — created for travellers who value stillness, privacy, and genuine warmth."
+        subtitle="The Traveller's Nest is a luxury boutique Hotel in Ghahi Gaon, Lakhimpur, Assam — created for travellers who value stillness, privacy, and genuine warmth."
         onNavigate={onNavigate}
       />
 
@@ -32,7 +32,7 @@ export default function AboutPage({ onNavigate }) {
             </h2>
             <p className="text-sm sm:text-base text-charcoal-muted leading-relaxed">
               Every stay at The Traveller’s Nest begins with a personal welcome at our gate in
-              Gandhi Gaon. Away from commercial hotels, our homestay offers a calm, private setting
+              Ghahi Gaon. Away from commercial hotels, our Hotel offers a calm, private setting
               where you can rest at your own pace and experience the authentic rhythm of
               Dhakuakhana.
             </p>

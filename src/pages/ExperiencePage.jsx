@@ -2,10 +2,10 @@ import PageHeader from '../components/PageHeader';
 import ExperienceSection from '../components/ExperienceSection';
 import EnquirySection from '../components/EnquirySection';
 import EditorialImage from '../components/EditorialImage';
-import { HOMESTAY_PHOTOS } from '../data/photos';
+import { Hotel_PHOTOS } from '../data/photos';
 
 export default function ExperiencePage({ onNavigate }) {
-  const roomPhotos = HOMESTAY_PHOTOS.filter((p) => p.category === 'rooms');
+  const roomPhotos = Hotel_PHOTOS.filter((p) => p.category === 'rooms');
 
   return (
     <>
@@ -24,7 +24,7 @@ export default function ExperiencePage({ onNavigate }) {
         <div className="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12">
           <div className="max-w-2xl mb-12 sm:mb-16">
             <p className="text-xs uppercase tracking-[0.26em] text-terracotta font-medium mb-3">
-              Inside the Homestay
+              Inside the Hotel
             </p>
             <h2 className="font-serif font-light text-3xl sm:text-5xl text-forest leading-[1.1]">
               Rooms & <span className="italic">Interior Details</span>

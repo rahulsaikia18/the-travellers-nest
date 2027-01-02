@@ -24,7 +24,7 @@ const EXPERIENCE_PILLARS = [
     number: '03',
     title: 'Discovering the Surroundings',
     description:
-      'Set in Gandhi Gaon, Dhakuakhana, the homestay places you amidst the scenic rural landscapes and gentle pace of Lakhimpur.',
+      'Set in Ghahi Gaon, Dhakuakhana, the Hotel places you amidst the scenic rural landscapes and gentle pace of Lakhimpur.',
   },
   {
     number: '04',

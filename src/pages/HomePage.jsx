@@ -26,7 +26,7 @@ export default function HomePage({ onNavigate }) {
       <div className="bg-ivory pb-16 sm:pb-24">
         <div className="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12 flex flex-wrap items-center justify-between gap-4">
           <p className="font-serif italic text-xl text-forest">
-            Want to read more about our sanctuary in Gandhi Gaon?
+            Want to read more about our sanctuary in Ghahi Gaon?
           </p>
           <a
             href="/about"

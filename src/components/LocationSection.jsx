@@ -4,7 +4,7 @@ import { getPhotoById } from '../data/photos';
 import { GOOGLE_MAPS_URL, SITE_INFO, WHATSAPP_URL } from '../data/siteConfig';
 
 export default function LocationSection() {
-  const locationPhoto = getPhotoById('gate'); // homestay gate.jpg (4:3 landscape)
+  const locationPhoto = getPhotoById('gate'); // Hotel gate.jpg (4:3 landscape)
 
   return (
     <section
@@ -42,8 +42,8 @@ export default function LocationSection() {
             </div>
 
             <p className="text-sm sm:text-base text-charcoal-muted leading-relaxed">
-              Situated in Gandhi Gaon, Dhakuakhana, in the Lakhimpur district of Assam, The
-              Traveller’s Nest offers a serene private homestay away from the rush of major
+              Situated in Ghahi Gaon, Dhakuakhana, in the Lakhimpur district of Assam, The
+              Traveller’s Nest offers a serene private Hotel away from the rush of major
               highways while remaining accessible to travellers exploring Upper Assam.
             </p>
 
@@ -51,7 +51,7 @@ export default function LocationSection() {
             <address className="not-italic border-l-2 border-terracotta pl-5 py-1 space-y-1 text-forest">
               <div className="flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-terracotta font-medium mb-2">
                 <MapPin className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>Homestay Address</span>
+                <span>Hotel Address</span>
               </div>
               <p className="font-serif text-2xl sm:text-3xl font-normal">{SITE_INFO.name}</p>
               <p className="text-sm sm:text-base text-charcoal">{SITE_INFO.addressLine1}</p>

@@ -10,7 +10,7 @@ export default function LocationPage({ onNavigate }) {
         eyebrow="Location"
         title="Dhakuakhana,"
         italicWord="Lakhimpur, Assam"
-        subtitle="Located in Gandhi Gaon, Dhakuakhana (787055) — a serene private homestay setting in Upper Assam."
+        subtitle="Located in Ghahi Gaon, Dhakuakhana (787055) — a serene private Hotel setting in Upper Assam."
         onNavigate={onNavigate}
       />
 

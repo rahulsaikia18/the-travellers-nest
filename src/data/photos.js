@@ -1,14 +1,14 @@
 /**
- * Manifest of all 15 original homestay photographs in public/assets/.
+ * Manifest of all 15 original Hotel photographs in public/assets/.
  * Interleaved across exterior/grounds and rooms/interiors so similar subjects
  * never appear serially in the gallery or slider.
  */
-export const HOMESTAY_PHOTOS = [
+export const Hotel_PHOTOS = [
   {
     id: 'building-long-range',
     number: '01',
-    src: '/assets/Homestay%20building%20image%20long%20range.jpg',
-    alt: "Wide exterior view of The Traveller's Nest luxury homestay in Dhakuakhana, Lakhimpur, Assam",
+    src: '/assets/Hotel%20building%20image%20long%20range.jpg',
+    alt: "Wide exterior view of The Traveller's Nest luxury Hotel in Dhakuakhana, Lakhimpur, Assam",
     caption: 'The Traveller’s Nest set amidst quiet Assamese greenery',
     category: 'exterior',
     orientation: 'landscape',
@@ -25,8 +25,8 @@ export const HOMESTAY_PHOTOS = [
   {
     id: 'entry',
     number: '03',
-    src: '/assets/homestay%20entry%20img.jpg',
-    alt: "Welcoming entrance pathway to The Traveller's Nest homestay in Gandhi Gaon, Dhakuakhana",
+    src: '/assets/Hotel%20entry%20img.jpg',
+    alt: "Welcoming entrance pathway to The Traveller's Nest Hotel in Ghahi Gaon, Dhakuakhana",
     caption: 'A calm welcome at the entrance',
     category: 'exterior',
     orientation: 'portrait',
@@ -35,7 +35,7 @@ export const HOMESTAY_PHOTOS = [
     id: 'room-mirror',
     number: '04',
     src: '/assets/room%20corner%20mirror.jpg',
-    alt: "Dressing mirror and interior corner at The Traveller's Nest homestay in Dhakuakhana",
+    alt: "Dressing mirror and interior corner at The Traveller's Nest Hotel in Dhakuakhana",
     caption: 'Warm interior finishes and mirror detail',
     category: 'rooms',
     orientation: 'portrait',
@@ -43,8 +43,8 @@ export const HOMESTAY_PHOTOS = [
   {
     id: 'building-1',
     number: '05',
-    src: '/assets/Homestay%20building%20image%201.jpg',
-    alt: "Exterior architecture of The Traveller's Nest boutique homestay in Dhakuakhana, Assam",
+    src: '/assets/Hotel%20building%20image%201.jpg',
+    alt: "Exterior architecture of The Traveller's Nest boutique Hotel in Dhakuakhana, Assam",
     caption: 'Warm architectural lines in natural daylight',
     category: 'exterior',
     orientation: 'portrait',
@@ -53,7 +53,7 @@ export const HOMESTAY_PHOTOS = [
     id: 'room-table',
     number: '06',
     src: '/assets/room%20image%20(table).jpg',
-    alt: "In-room table and seating corner at The Traveller's Nest homestay in Lakhimpur, Assam",
+    alt: "In-room table and seating corner at The Traveller's Nest Hotel in Lakhimpur, Assam",
     caption: 'A quiet table for morning tea or reading',
     category: 'rooms',
     orientation: 'portrait',
@@ -61,8 +61,8 @@ export const HOMESTAY_PHOTOS = [
   {
     id: 'gate',
     number: '07',
-    src: '/assets/homestay%20gate.jpg',
-    alt: "Main arrival gate of The Traveller's Nest homestay in Dhakuakhana, Lakhimpur, Assam",
+    src: '/assets/Hotel%20gate.jpg',
+    alt: "Main arrival gate of The Traveller's Nest Hotel in Dhakuakhana, Lakhimpur, Assam",
     caption: 'Arrival at The Traveller’s Nest',
     category: 'exterior',
     orientation: 'landscape',
@@ -71,7 +71,7 @@ export const HOMESTAY_PHOTOS = [
     id: 'room-bed-2',
     number: '08',
     src: '/assets/room%20bed%20img%202.jpg',
-    alt: "Guest room interior and bed arrangement at The Traveller's Nest homestay in Lakhimpur",
+    alt: "Guest room interior and bed arrangement at The Traveller's Nest Hotel in Lakhimpur",
     caption: 'Clean, serene interiors for unhurried nights',
     category: 'rooms',
     orientation: 'portrait',
@@ -79,8 +79,8 @@ export const HOMESTAY_PHOTOS = [
   {
     id: 'building-2',
     number: '09',
-    src: '/assets/Homestay%20building%20image%202.jpg',
-    alt: "Side elevation and surroundings of The Traveller's Nest homestay in Lakhimpur, Assam",
+    src: '/assets/Hotel%20building%20image%202.jpg',
+    alt: "Side elevation and surroundings of The Traveller's Nest Hotel in Lakhimpur, Assam",
     caption: 'Quiet grounds and private accommodation',
     category: 'exterior',
     orientation: 'portrait',
@@ -89,7 +89,7 @@ export const HOMESTAY_PHOTOS = [
     id: 'room-washroom',
     number: '10',
     src: '/assets/room%20washroom.jpg',
-    alt: "Clean private washroom at The Traveller's Nest homestay in Dhakuakhana, Assam",
+    alt: "Clean private washroom at The Traveller's Nest Hotel in Dhakuakhana, Assam",
     caption: 'Private, well-kept washroom',
     category: 'rooms',
     orientation: 'portrait',
@@ -97,7 +97,7 @@ export const HOMESTAY_PHOTOS = [
   {
     id: 'gate-poster',
     number: '11',
-    src: '/assets/homestay%20gate%20poster.jpg',
+    src: '/assets/Hotel%20gate%20poster.jpg',
     alt: "Signage and entrance gate detail at The Traveller's Nest in Dhakuakhana, Assam",
     caption: 'The Traveller’s Nest nameplate at the gate',
     category: 'exterior',
@@ -115,9 +115,9 @@ export const HOMESTAY_PHOTOS = [
   {
     id: 'building-3',
     number: '13',
-    src: '/assets/Homestay%20building%20image%203.jpg',
-    alt: "Garden-facing view of The Traveller's Nest homestay building in Dhakuakhana",
-    caption: 'Surrounded by the stillness of Gandhi Gaon',
+    src: '/assets/Hotel%20building%20image%203.jpg',
+    alt: "Garden-facing view of The Traveller's Nest Hotel building in Dhakuakhana",
+    caption: 'Surrounded by the stillness of Ghahi Gaon',
     category: 'exterior',
     orientation: 'portrait',
   },
@@ -125,7 +125,7 @@ export const HOMESTAY_PHOTOS = [
     id: 'room-corner',
     number: '14',
     src: '/assets/room%20corner%20img.jpg',
-    alt: "Quiet room corner detail inside The Traveller's Nest boutique homestay in Assam",
+    alt: "Quiet room corner detail inside The Traveller's Nest boutique Hotel in Assam",
     caption: 'Thoughtful corners designed for quiet ease',
     category: 'rooms',
     orientation: 'portrait',
@@ -142,5 +142,5 @@ export const HOMESTAY_PHOTOS = [
 ];
 
 export function getPhotoById(id) {
-  return HOMESTAY_PHOTOS.find((photo) => photo.id === id) || HOMESTAY_PHOTOS[0];
+  return Hotel_PHOTOS.find((photo) => photo.id === id) || Hotel_PHOTOS[0];
 }

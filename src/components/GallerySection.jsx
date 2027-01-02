@@ -4,7 +4,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Maximize2 } from 'lucide-react';
 import EditorialImage from './EditorialImage';
 import Lightbox from './Lightbox';
-import { HOMESTAY_PHOTOS } from '../data/photos';
+import { Hotel_PHOTOS } from '../data/photos';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -21,8 +21,8 @@ export default function GallerySection() {
 
   const visiblePhotos =
     filter === 'all'
-      ? HOMESTAY_PHOTOS
-      : HOMESTAY_PHOTOS.filter((p) => p.category === filter);
+      ? Hotel_PHOTOS
+      : Hotel_PHOTOS.filter((p) => p.category === filter);
 
   useEffect(() => {
     const ctx = gsap.context(() => {
